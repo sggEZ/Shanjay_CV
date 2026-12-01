@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shanjay's Welcome Gaze</title>
+  <link rel="icon" type="image/webp" href="images/gif1.webp">
+  <meta name="description" content="Shanjay’s portfolio. Choose how you’d like to enter.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Welcome to my humble abode! </h1>
+    <p class="who">I’m Shanjay. A curious mind, an aspiring developer, and an occasional digital tinker.</p>
+    <p class="sub">Whether you’re here to see what I can do or simply to wander around, you’re more than welcome.</p>
+
+    <hr>
+
+    <h2>So, how would you like to proceed?</h2>
+    <!--Hellooo Inspector, how's it going? Yes I use some aid from AI to build this website mostly on the CSS and Javascript part, It's hard amd complicated you know finding the right padding and organizing your page. The idea is mine all mine, just utilized the AI to expand it more and bring it closer to what I imagined :3-->
+
+    <div class="options">
+      <a class="option primary" href="resume.html">
+        <strong>1. Straight to the point</strong>
+        <span>Let’s keep things professional.</span>
+      </a>
+      <a class="option" href="scenic.html">
+        <strong>2. Take the scenic route</strong>
+        <span>Let’s explore a little.</span>
+      </a>
+    </div>
+    <p class="foot" id="foot">Two paths. One destination: getting to know me.</p>
+  </main>
+
+  <script>
+    // Hello Inspector :) Here to make some things more efficient: Keyboard shortcuts: press 1 or 2
+    document.addEventListener("keydown", e => {
+      if (e.key === "1") location.href = "resume.html";
+      if (e.key === "2") location.href = "scenic.html";
+    });
+  </script>
+</body>
+</html>
